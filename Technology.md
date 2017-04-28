@@ -1,0 +1,1 @@
+The front end to ToastDos uses a few technologies that contributors should be familiar with.
