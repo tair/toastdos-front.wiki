@@ -8,6 +8,12 @@ If you peak inside the `package.json` file you'll see the list of dependencies. 
 
 This is pretty much everything needed to start developing for the client locally.
 
+### Generate Orcid App Config
+
+GOAT uses OAuth with ORCID for authentication. In order for users to authenticate with your app, you'll need to set some configuration options.
+
+Running `node ./scripts/generate_orcid_file.js` will generate a boilerplate orcid config file in your `resources/` directory called `orcid_app_info.json`. If you open this file up you can edit it with the appropriate details. The client config only needs the redirect URL. See backend docs for setting up an orcid App [here](https://github.com/tair/toastdos-back/wiki/Setting-Up-Your-Environment).
+
 ### Starting the Development Server
 
 Once you've installed all the dependencies. You can simply run `npm start` in the project root and the development server will start.
