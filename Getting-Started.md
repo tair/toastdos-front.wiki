@@ -1,6 +1,3 @@
-Getting Started
-=======
-
 ### Setting up your environment
 
 Before getting started you must have NodeJS and NPM installed. (They usually come packaged together).
