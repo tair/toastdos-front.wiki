@@ -1,4 +1,4 @@
-### Setting up your environment
+### Setting Up Your Environment
 
 Before getting started you must have NodeJS and NPM installed. (They usually come packaged together).
 
@@ -8,7 +8,7 @@ If you peak inside the `package.json` file you'll see the list of dependencies. 
 
 This is pretty much everything needed to start developing for the client locally.
 
-### Starting the development server
+### Starting the Development Server
 
 Once you've installed all the dependencies. You can simply run `npm start` in the project root and the development server will start.
 
