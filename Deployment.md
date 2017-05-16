@@ -50,7 +50,7 @@ The configuration for Nginx is located at `/etc/nginx/conf.d/toastdos.conf `. He
 
 #### Systemd
 
-The backend is managed as a service under systemd. The unit file for configuring how systemd managed is can be found at `/etc/systemd/user/toastdos-back.service`.
+The backend is managed as a service under systemd. The unit file for configuring how systemd managed is can be found at `/etc/systemd/user/toastdos-back.service`. If any of the proud lion database variables need to be changed, edit them here.
 
 You can restart the app manually with `sudo systemctl restart toastdos-back`.
 
