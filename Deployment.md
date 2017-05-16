@@ -46,6 +46,14 @@ The frontend is built in its deployment working directory, and the resulting sta
 
 #### Nginx configuration
 
-The configuration for Nginx is located at `/etc/nginx/conf.d/toastdos.conf `. Here you'll see the confutation for both the static front and, and the proxy that handles request forwarding to the backend. If you're familiar with NGINX configuration this should be self explanatory, otherwise consult the [NGINX Docs](https://nginx.org/en/docs/) to learn what each of the configuration options is doing. In the current deployment...
+The configuration for Nginx is located at `/etc/nginx/conf.d/toastdos.conf `. Here you'll see the confutation for both the static front and, and the proxy that handles request forwarding to the backend. If you're familiar with NGINX configuration this should be self explanatory, otherwise consult the [NGINX Docs](https://nginx.org/en/docs/) to learn what each of the configuration options is doing. In the current deployment api shouldn't have to touch these files, but that is where they are located should the need come up.
 
 #### Systemd
+
+The backend is managed as a service under systemd. The unit file for configuring how systemd managed is can be found at `/etc/systemd/user/toastdos-back.service`.
+
+You can restart the app manually with `sudo systemctl restart toastdos-back`.
+
+Stop it with `sudo systemctl stop toastdos-back`.
+
+Start it with `sudo systemctl start toastdos-back`.
