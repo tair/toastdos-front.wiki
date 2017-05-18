@@ -16,7 +16,7 @@ Running `node ./scripts/generate_orcid_file.js` will generate a boilerplate orci
 
 ### Starting the Development Server
 
-Once you've installed all the dependencies. You can simply run `npm start` in the project root and the development server will start.
+Once you've installed all the dependencies, simply run `npm start` in the project root and the development server will start.
 
 Once your frontend is done compiling you'll be able to browse it at [http://localhost:8080](http://localhost:8080). As you save changes to your code, it should automatically refresh your browser to reflect your changes, you do not need to restart the development server each time you change your code.
 
