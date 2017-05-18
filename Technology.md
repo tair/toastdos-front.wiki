@@ -5,21 +5,21 @@ The front end to ToastDos uses quite a few technologies that contributors should
 
 A lot of these patterns and practices may be new and mysterious to developers who haven't used them or similar ones before. The documentation should definitely be looked at to get a grasp of the core concepts from each of these libraries.
 
-### ReactJS https://facebook.github.io/react/
+### [ReactJS](https://facebook.github.io/react/)
 
 React is a Javascript UI library. It organizes the UI elements into modular **components**. Components can have properties passed in which determine how it renders and its behavior.
 
-### Redux http://redux.js.org
+### [Redux](http://redux.js.org)
 
 Redux is a state container for JavaScript web applications. Redux manages a global state for your application, thats state is updated via dispatching predefined **actions**. **Reducers** then handle these actions and based on the type of action and data from the action, update the state accordingly. React components can have some of their properties mapped to parts of the redux state, when those parts of the state change the components will automatically update to reflect those changes.
 
-### React-Redux https://github.com/reactjs/react-redux
+### [React-Redux](https://github.com/reactjs/react-redux)
 
 Provides some simple but useful utilities for connecting react components to your redux state (as mentioned above).
 
 Using React and Redux together like this is a very common practice in modern web applications, so searching for resources on using them should not be difficult.
 
-### Reselect https://github.com/reactjs/reselect
+### [Reselect](https://github.com/reactjs/reselect)
 
 Reselect provides some useful utilities for building state **selectors**. We mentioned above that its common to connect properties of your react components to pieces of your state. Selectors provide a helpful layer of abstraction for doing that as your application and redux state grow in size. Selectors let you define more complex logic for pulling computed properties out of your state.
 
@@ -45,15 +45,15 @@ The other major advantage of this is that it lets us put this logic in one place
 
 In addition to libraries used by the application code, there are some additional tools that make development easier and are essential to the development and deployment process.
 
-### NodeJS http://nodejs.org
+### [NodeJS](http://nodejs.org)
 
 If you aren't familiar with it already, **NodeJS** is a JavaScript runtime. Many of the tasks and tools in this project depend on it to run locally when developing
 
-### NPM https://www.npmjs.com
+### [NPM](https://www.npmjs.com)
 
 NPM is a package manager that ships with NodeJS. It has become the primary mechanism for dependency management and package installation within the JavaScript community. It also has a handy task runner built in. (You use this when you do `npm run`, for example.)
 
-### Webpack http://webpack.github.io
+### [Webpack](http://webpack.github.io)
 
 **NOTE: We are using Webpack 1.0! at the time of writing this 2.0 had just been released. Keep that in mind when searching for documentation. Upgrading to 2.0 should not be too hard if that's something future maintainers want to do.**
 
