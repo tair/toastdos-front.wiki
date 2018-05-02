@@ -1,5 +1,5 @@
-We are using Zube to track our project status and sprints.
+We are using Github projects to track our project status.
 
 [More information here](https://github.com/tair/toastdos-back/wiki/Project-Tracking).
 
-[See Kanban board here](https://zube.io/projects/5692/kanban).
+[View the project board here](https://github.com/tair/toastdos-back/projects/1).
