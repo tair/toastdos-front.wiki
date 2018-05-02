@@ -45,6 +45,10 @@ The other major advantage of this is that it lets us put this logic in one place
 
 In addition to libraries used by the application code, there are some additional tools that make development easier and are essential to the development and deployment process.
 
+### [Bootstrap](https://getbootstrap.com/)/[Reactstrap](https://reactstrap.github.io/)
+
+Bootstrap is a well-known component library for front-end design, and Reactstrap is a supporting library of components for use with React projects, based off Bootstrap CSS. 
+
 ### [NodeJS](http://nodejs.org)
 
 If you aren't familiar with it already, **NodeJS** is a JavaScript runtime. Many of the tasks and tools in this project depend on it to run locally when developing
@@ -55,7 +59,7 @@ NPM is a package manager that ships with NodeJS. It has become the primary mecha
 
 ### [Webpack](http://webpack.github.io)
 
-**NOTE: We are using Webpack 1.0! at the time of writing this 2.0 had just been released. Keep that in mind when searching for documentation. Upgrading to 2.0 should not be too hard if that's something future maintainers want to do.**
+**NOTE: We are using Webpack 1.0! Webpack is up to 4.0 at time of writing, but the Redux devtools require 1.0 as a dependency. Keep this in mind if you want to update.**
 
 If you've peeked at the code base already, you'll notice that there are MANY JavaScript files spread throughout multiple organized directories that reference each other. You can think of web pack as the build system for the project. It "compiles" all these source files into a single file, and generates the base HTML page that the rest of the app is "injected" into. It's configured with the `webpack.config.js` file. This file might seem a bit daunting but a quick read on the web pack documentation and internet searching should make it clear what each part does. Webpack also handles compiling/naming other assets like CSS files and images.
 
